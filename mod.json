@@ -8,12 +8,6 @@
     "name": "Ship Only CBF",
     "developer": "Rhys",
     "description": "Automatically enables Click Between Frames only while in Ship mode.",
-    "dependencies": {
-        "syzzi.click_between_frames": {
-            "version": "*",
-            "importance": "required"
-        }
-    },
     "settings": {
         "for-ship-only": {
             "name": "For Ship Only?",
