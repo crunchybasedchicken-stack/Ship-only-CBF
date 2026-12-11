@@ -1,0 +1,25 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "rhys.ship-only-cbf",
+    "name": "Ship Only CBF",
+    "developer": "Rhys",
+    "description": "Automatically enables Click Between Frames only while in Ship mode.",
+    "dependencies": {
+        "syzzi.click_between_frames": {
+            "version": "*",
+            "importance": "required"
+        }
+    },
+    "settings": {
+        "for-ship-only": {
+            "name": "For Ship Only?",
+            "description": "Automatically enables CBF in Ship mode and disables it in all other gamemodes.",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
